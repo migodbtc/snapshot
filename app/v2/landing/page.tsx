@@ -14,6 +14,7 @@ import {
   MessageSquareQuote,
   Mail,
   Sparkles,
+  FileText,
 } from "lucide-react";
 import { SiGithub } from "react-icons/si";
 import { FaLinkedin } from "react-icons/fa6";
@@ -870,6 +871,25 @@ export default function V2HomePage() {
                   >
                     <Mail className="w-3.5 h-3.5 text-slate-400 group-hover:text-rose-400 transition-colors shrink-0" />
                     <span>migueljustin.bunda@gmail.com</span>
+                  </a>
+                </div>
+              </div>
+
+              {/* Downloadable Snapshot Resume PDF Badge */}
+              <div className="grid grid-cols-[65px_1fr] sm:grid-cols-[75px_1fr] items-center gap-2 pt-1">
+                <span aria-hidden="true" />
+                <div>
+                  <a
+                    href="/snapshot-resume"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-neutral-900/80 hover:bg-neutral-900 border border-white/10 hover:border-rose-500/40 text-slate-300 hover:text-white transition-all duration-200 select-none group/badge shadow-sm cursor-pointer"
+                  >
+                    <FileText className="w-4 h-4 text-rose-500 group-hover/badge:scale-110 transition-transform duration-200 shrink-0" />
+                    <span className="text-xs sm:text-sm font-mono tracking-wide">
+                      Download Snapshot as PDF
+                    </span>
+                    <ArrowUpRight className="w-3.5 h-3.5 text-slate-500 group-hover/badge:text-rose-500 group-hover/badge:translate-x-0.5 group-hover/badge:-translate-y-0.5 transition-all duration-200 shrink-0" />
                   </a>
                 </div>
               </div>

@@ -119,7 +119,7 @@ export function V2Navbar() {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="absolute top-full left-4 right-4 z-50 bg-[#0d121c]/95 border border-white/10 rounded-2xl p-5 shadow-2xl flex flex-col gap-3 md:hidden">
+        <div className="absolute top-full left-4 right-4 z-50 bg-neutral-950/95 backdrop-blur-md border border-white/10 rounded-2xl p-5 shadow-2xl flex flex-col gap-3 md:hidden">
           <div className="flex flex-col gap-1 pb-3 border-b border-white/10">
             {navLinks.map(({ label, href, icon: Icon }) => {
               const isActive =
