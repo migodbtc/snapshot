@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Home, Laptop, Sparkles, BookOpen, Menu, X, ArrowUpRight } from "lucide-react";
+import { Home, Laptop, Sparkles, BookOpen, BriefcaseBusiness, Menu, X, ArrowUpRight } from "lucide-react";
 
 export function V2Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -13,6 +13,7 @@ export function V2Navbar() {
   const navLinks = [
     { label: "Landing", href: "/", icon: Home },
     { label: "Projects", href: "/projects", icon: Laptop },
+    { label: "Experience", href: "/experience", icon: BriefcaseBusiness },
     { label: "Skills", href: "/skills", icon: Sparkles },
     { label: "Blog", href: "/blog", icon: BookOpen },
   ];
@@ -64,6 +65,7 @@ export function V2Navbar() {
             const isActive =
               (href === "/" && (pathname === "/" || pathname === "/v2" || pathname === "/v2/landing")) ||
               (href === "/projects" && (pathname?.startsWith("/projects") || pathname?.startsWith("/v2/projects"))) ||
+              (href === "/experience" && (pathname?.startsWith("/experience") || pathname?.startsWith("/v2/experience"))) ||
               (href === "/skills" && (pathname?.startsWith("/skills") || pathname?.startsWith("/v2/skills"))) ||
               (href === "/blog" && (pathname?.startsWith("/blog") || pathname?.startsWith("/v2/blog")));
 
@@ -123,6 +125,7 @@ export function V2Navbar() {
               const isActive =
                 (href === "/" && (pathname === "/" || pathname === "/v2" || pathname === "/v2/landing")) ||
                 (href === "/projects" && (pathname?.startsWith("/projects") || pathname?.startsWith("/v2/projects"))) ||
+                (href === "/experience" && (pathname?.startsWith("/experience") || pathname?.startsWith("/v2/experience"))) ||
                 (href === "/skills" && (pathname?.startsWith("/skills") || pathname?.startsWith("/v2/skills"))) ||
                 (href === "/blog" && (pathname?.startsWith("/blog") || pathname?.startsWith("/v2/blog")));
 

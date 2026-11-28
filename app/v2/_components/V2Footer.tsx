@@ -429,6 +429,11 @@ export const V2Footer = () => {
               Projects
             </Link>
 
+            <Link href="/experience" className={footerLinkStyle}>
+              <BriefcaseBusinessIcon size={16} className="shrink-0" />
+              Experience
+            </Link>
+
             <Link href="/skills" className={footerLinkStyle}>
               <Sparkles size={16} className="shrink-0" />
               Skills
@@ -557,6 +562,11 @@ export const V2Footer = () => {
               <Link href="/projects" className={`${footerLinkStyle} text-sm`}>
                 <Laptop size={14} className="shrink-0" />
                 Projects
+              </Link>
+
+              <Link href="/experience" className={`${footerLinkStyle} text-sm`}>
+                <BriefcaseBusinessIcon size={14} className="shrink-0" />
+                Experience
               </Link>
 
               <Link href="/skills" className={`${footerLinkStyle} text-sm`}>

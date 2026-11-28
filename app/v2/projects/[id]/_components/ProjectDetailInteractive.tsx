@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { motion, useScroll, useSpring } from "framer-motion";
+import { motion } from "framer-motion";
 import { ArrowLeft, Activity } from "lucide-react";
 import type { Project } from "@/lib/constants/projects";
 import { ProjectDeviceShowcase } from "./ProjectDeviceShowcase";
@@ -24,22 +24,8 @@ export function ProjectDetailInteractive({
   const [hoveredSkill, setHoveredSkill] = useState<string | null>(null);
   const [hoveredParaIdx, setHoveredParaIdx] = useState<number | null>(null);
 
-  // Top reading scroll progress bar
-  const { scrollYProgress } = useScroll();
-  const smoothProgress = useSpring(scrollYProgress, {
-    stiffness: 120,
-    damping: 24,
-    restDelta: 0.001,
-  });
-
   return (
     <>
-      {/* Editorial Scroll Progress Bar (Top Accent) */}
-      <motion.div
-        style={{ scaleX: smoothProgress }}
-        className="fixed top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-rose-600 via-rose-500 to-rose-400 origin-left z-50 shadow-[0_0_12px_rgba(244,63,94,0.7)]"
-      />
-
       <div className="relative z-10 w-full px-6 sm:px-10 md:px-12 lg:px-16 py-8 sm:py-12 flex flex-col justify-start">
         {/* Breadcrumb Back Link (Enters with soft fade-in) */}
         <motion.div

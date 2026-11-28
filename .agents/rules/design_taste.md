@@ -71,7 +71,7 @@ Every new route, section, or component MUST explicitly account for all 5 Tailwin
 
 ## 4. Zero-Bloat & Strategic Placement Constraints
 
-1. **No Badge / Pill Spam**: Never render tag clouds or pill arrays on cards. Use dot-separated mono text (` · `) or clean icon+label rows (`SkillRow`).
+1. **No Badge / Pill Spam & No Eyebrow Tags Above Titles**: Never render tag clouds or pill arrays on cards, and NEVER add bracketed eyebrow tags (e.g., `[ SECTION ]`) above page or section `<h1>`/`<h2>` titles—start cleanly with the split-color heading (`Page <span className="text-rose-600">Title</span>`). Use dot-separated mono text (` · `) or clean icon+label rows (`SkillRow`).
 2. **No Card-Inside-Card Nesting**: Use whitespace, typography scale, and `border-white/10` dividers rather than wrapping sub-groups in rounded boxes.
 3. **Strategic CTA Budget**: Max **1 primary CTA** per section (`bg-rose-800 rounded-full`). Secondary actions use directional `ArrowUpRight` links.
 4. **Restrained Iconography & Focus-Dimming**: Icons are reserved for nav, directional arrows, and tech stacks—never decorative clutter beside headings. Interactive lists (`AboutFyiCard`, `BlogSidebarItem`, `ProjectTimelineItem`) dim non-hovered siblings (`opacity-50`) instead of shouting at rest.

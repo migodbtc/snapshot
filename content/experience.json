@@ -1,5 +1,85 @@
 [
   {
+    "id": "questronix-2026",
+    "order": 1,
+    "role": "Software Implementation Specialist",
+    "company_name": "Questronix Corporation",
+    "shortened_date": "Nov 2026 to Present",
+    "start_date": "November 2026",
+    "finish_date": "Present",
+    "technologies": [],
+    "achievements": [],
+    "images": [],
+    "summary": "Joining Questronix Corporation as a Software Implementation Specialist, marking my first full-time role with onboarding beginning on December 1, 2026. I am looking forward to integrating into the workforce culture, learning from people across the organization, and growing both as an individual and as a professional."
+  },
+  {
+    "id": "marzayah-phoenix-2026",
+    "order": 2,
+    "role": "Web Engineer",
+    "company_name": "Marzayah Phoenix Agency Consultancy Corporation",
+    "shortened_date": "Nov 2026 to Present",
+    "start_date": "November 2026",
+    "finish_date": "Present",
+    "technologies": [
+      "Next.js",
+      "Reactjs",
+      "TypeScript",
+      "TailwindCSS",
+      "AWS",
+      "AWS CDK",
+      "AWS Lambda",
+      "DynamoDB",
+      "Cloudflare",
+      "CloudWatch",
+      "Node.js",
+      "Git",
+      "GitHub"
+    ],
+    "achievements": [
+      "Designed, built, and deployed an end-to-end static web platform using Next.js, React, TypeScript, and Tailwind CSS, including a 15-offering service explorer with URL deep-linking and an executive operations console prototype",
+      "Provisioned and manage the production cloud infrastructure on AWS (API Gateway, Lambda, and DynamoDB) with Cloudflare DNS, while overseeing ongoing cloud costing and pricing",
+      "Instrumented website observability and telemetry through CloudWatch dashboards and scheduled Cloudflare monitoring",
+      "Implemented multi-layered lead-capture security and anti-spam protection combining Cloudflare Turnstile, client/server rate limiting, input sanitization, and Philippine Data Privacy Act (RA 10173)-compliant ephemeral draft handling",
+      "Architected a purpose-built, domain-specific agentic SDLC workflow in Google Antigravity governed by AGENTS.md—combining specialized skills, policies, automated gates and scripts, and agentic Kanban management across UI wireframing, 1:1 React implementation, static security/XSS auditing, and AWS deployment"
+    ],
+    "images": [
+      "/images/experience/marzayah_logo.jpg",
+      "/images/experience/marzayah_hero.jpg",
+      "/images/experience/marzayah_about.png"
+    ],
+    "summary": "I was commissioned to build the official website for Mar-Zayah Phoenix Agency Consultancy Corporation to make their company profile and HMO/insurance services digitally accessible to current and prospective clients across the Philippines. Beyond initial development, I serve as the sole maintainer handling feature updates, new client requests, cloud costing and pricing management, and overall website monitoring and observability."
+  },
+  {
+    "id": "accenture-2026",
+    "order": 3,
+    "role": "Fullstack Development Trainee",
+    "company_name": "Accenture",
+    "shortened_date": "Oct 2026 to Nov 2026",
+    "start_date": "October 2026",
+    "finish_date": "November 2026",
+    "technologies": [
+      "Java",
+      "Java Collections",
+      "Java Streams",
+      "IntelliJ IDEA",
+      "Git"
+    ],
+    "achievements": [
+      "Built object-oriented Java modules in IntelliJ IDEA covering encapsulation, inheritance, and defensive validation (e.g., BankAccount and SavingsAccount class hierarchies)",
+      "Applied Java Collections and the Streams API to implement data transformation, filtering, and algorithmic problem-solving exercises",
+      "Earned the HackerRank Java (Silver) badge (193 points) through structured coding challenges during the training sprint",
+      "Maintained version-controlled Java coursework repositories with Git while balancing concurrent technical interviews"
+    ],
+    "images": [
+      "/images/experience/accenture_logo.png",
+      "/images/experience/accenture_java_ide.jpg",
+      "/images/experience/accenture_hackerrank_java.png"
+    ],
+    "summary": "Participated in Accenture's full-stack development training program offered during my Associate Software Engineer application hold. Used the program to maintain technical momentum while actively interviewing—completing a focused month of core Java, data structures and algorithms, Collections, and Streams before stepping away ahead of the January–February final assessment to pursue new career opportunities."
+  },
+  {
+    "id": "rakso-internship-2026",
+    "order": 4,
     "role": "Backend Development Intern",
     "company_name": "Rakso Creative Technologies",
     "shortened_date": "Jan 2026 to Apr 2026",
@@ -29,8 +109,6 @@
       "/images/experience/rakso_outside.jpg",
       "/images/experience/certification_raks.jpg"
     ],
-    "summary": "During my internship at Rakso Creative Technologies, I was able to be part of a team that had its own agile development cycle for a custom-fit internal CRM application that would help streamline the fragmented data sources and answer the need for better quality-of-life in the data management and manipulation regarding sales, leads, clients, contracts, deals etc. Additionally, I was able to utilize the freedom given to us by being hands-on regarding cloud infrastructure, DevOps, containerization, and more.",
-    "id": "rakso-internship-2026",
-    "order": 1
+    "summary": "During my internship at Rakso Creative Technologies, I was able to be part of a team that had its own agile development cycle for a custom-fit internal CRM application that would help streamline the fragmented data sources and answer the need for better quality-of-life in the data management and manipulation regarding sales, leads, clients, contracts, deals etc. Additionally, I was able to utilize the freedom given to us by being hands-on regarding cloud infrastructure, DevOps, containerization, and more."
   }
 ]

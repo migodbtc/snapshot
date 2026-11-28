@@ -4,8 +4,8 @@
     "slug": "engram-ai",
     "projectName": "Engram AI",
     "startDate": "2026-09",
-    "endDate": "2026-10",
-    "currentlyWorking": true,
+    "endDate": "2026-11",
+    "currentlyWorking": false,
     "skills": [
       "Next.js",
       "TypeScript",
