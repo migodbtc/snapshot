@@ -26,6 +26,7 @@ const nextConfig: NextConfig = {
       "./.gemini/**/*",
       "./audit_log.txt",
       "./brain/**/*",
+      "./archive/**/*",
     ],
   },
   async headers() {

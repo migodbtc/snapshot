@@ -1,16 +1,19 @@
-import V2ExperiencePage from "@/app/v2/experience/page";
-import { V2Footer } from "@/app/v2/_components/V2Footer";
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/content";
+import ExperienceClient from "./_components/ExperienceClient";
+import { V2Footer } from "@/app/_components/V2Footer";
 
-export const metadata = {
-  title: "Career Experience | Snapshot Portfolio",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Career Experience",
   description:
     "Career progression, software engineering internship, cloud infrastructure work, and academic milestones of Miguel Justin Bunda.",
-};
+  path: "/experience",
+});
 
 export default function ExperiencePage() {
   return (
     <>
-      <V2ExperiencePage />
+      <ExperienceClient />
       <V2Footer />
     </>
   );

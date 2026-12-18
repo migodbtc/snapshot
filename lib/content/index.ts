@@ -9,6 +9,7 @@ import experienceData from "@/content/experience.json";
 import educationData from "@/content/education.json";
 import siteConfigData from "@/content/site-config.json";
 import aboutData from "@/content/about.json";
+import certificationsData from "@/content/certifications.json";
 
 import {
   ProjectsArraySchema,
@@ -19,6 +20,7 @@ import {
   EducationArraySchema,
   SiteConfigSchema,
   AboutContentSchema,
+  CertificationsArraySchema,
   type Project,
   type BlogPost,
   type SkillSection,
@@ -28,6 +30,7 @@ import {
   type EducationItem,
   type AboutContent,
   type TestimonyItem,
+  type CertificationItem,
 } from "./schemas";
 
 /**
@@ -117,6 +120,13 @@ export function getTestimonies(): TestimonyItem[] {
 }
 
 /**
+ * Returns certifications from content/certifications.json.
+ */
+export function getCertifications(): CertificationItem[] {
+  return CertificationsArraySchema.parse(certificationsData);
+}
+
+/**
  * Computes combined timeline data from experience.json and education.json.
  */
 export function getTimeline(): TimelineData {
@@ -134,3 +144,4 @@ export function getTimeline(): TimelineData {
 
 export * from "./schemas";
 export * from "./icons";
+export * from "./metadata";

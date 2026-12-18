@@ -1,0 +1,76 @@
+[
+  {
+    "id": "uipath-document-understanding-overview",
+    "title": "UiPath Document Understanding Overview",
+    "issuer": "UiPath Academy",
+    "date": "Issued Dec 17, 2026",
+    "description": "Covers Intelligent Document Processing (IDP) workflows for unstructured and semi-structured data. Details the end-to-end Document Understanding framework—Digitization (OCR), Classification, Extraction, and Human-in-the-Loop Validation via Action Center—alongside AI Center, Studio integration, and AI Units licensing.",
+    "badge": "/images/certifications/uipath.png",
+    "invertBadge": true,
+    "tags": [
+      "Intelligent Document Processing",
+      "OCR & Digitization",
+      "Document Classification",
+      "Data Extraction",
+      "Human-in-the-Loop",
+      "AI Center"
+    ],
+    "showInResume": false
+  },
+  {
+    "id": "uipath-introduction-to-ixp",
+    "title": "Introduction to UiPath IXP",
+    "issuer": "UiPath Academy",
+    "date": "Issued Dec 16, 2026",
+    "description": "Introduces UiPath IXP (Intelligent Xtraction and Processing), unifying Communications Mining and Document Understanding for complex, unstructured data. Focuses on agentic automation integration and generative AI zero-shot extraction across variable, unformatted document layouts.",
+    "badge": "/images/certifications/uipath.png",
+    "invertBadge": true,
+    "tags": [
+      "UiPath IXP",
+      "Generative Extraction",
+      "Communications Mining",
+      "Unstructured Data",
+      "Agentic Automation",
+      "Zero-Shot AI"
+    ],
+    "showInResume": false
+  },
+  {
+    "id": "aws-cloud-practitioner",
+    "title": "AWS Certified Cloud Practitioner",
+    "issuer": "Amazon Web Services (AWS)",
+    "date": "Issued Nov 2026 · Expires Nov 2029",
+    "credentialId": "954e75d4efac490da215c5270f49c5d1",
+    "description": "Validates foundational fluency across the AWS Cloud ecosystem. Demonstrates core proficiency in cloud computing paradigms, AWS core compute, storage, networking, identity and security compliance, billing architectures, and high-availability design principles.",
+    "summary": "Validates foundational fluency across AWS core compute, storage, VPC networking, IAM & security compliance, billing architectures, and high-availability design.",
+    "badge": "/images/certifications/aws-certified-cloud-practitioner.png",
+    "tags": [
+      "AWS Cloud",
+      "Cloud Architecture",
+      "IAM & Security",
+      "EC2 & S3",
+      "VPC Networking",
+      "High Availability"
+    ],
+    "showInResume": true
+  },
+  {
+    "id": "aws-ai-practitioner",
+    "title": "AWS Certified AI Practitioner",
+    "issuer": "Amazon Web Services (AWS)",
+    "date": "Issued Sep 2026 · Expires Sep 2029",
+    "credentialId": "c29cd4bd008f4955a42f4ed160f7fd06",
+    "description": "Certified in foundational and agentic AI architectures on AWS. Validates expertise spanning foundation models, Amazon Bedrock, vector RAG retrieval pipelines, generative AI security, prompt engineering, and responsible AI governance.",
+    "summary": "Validates expertise across foundation models, Amazon Bedrock, vector RAG retrieval pipelines, generative AI security, prompt engineering, and responsible AI governance.",
+    "badge": "/images/certifications/aws-certified-ai-practitioner.png",
+    "tags": [
+      "AWS Bedrock",
+      "Generative AI",
+      "Foundation Models",
+      "RAG Pipelines",
+      "Prompt Engineering",
+      "Cloud Security"
+    ],
+    "showInResume": true
+  }
+]

@@ -1,16 +1,19 @@
-import V2SkillsPage from "@/app/v2/skills/page";
-import { V2Footer } from "@/app/v2/_components/V2Footer";
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/content";
+import SkillsClient from "./_components/SkillsClient";
+import { V2Footer } from "@/app/_components/V2Footer";
 
-export const metadata = {
-  title: "Skills & Certifications | Snapshot Portfolio",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Skills & Certifications",
   description:
     "A directory of technical capabilities, frameworks, cloud platforms, and verified credentials accumulated across engineering projects, academic studies, and production environments.",
-};
+  path: "/skills",
+});
 
 export default function SkillsPage() {
   return (
     <>
-      <V2SkillsPage />
+      <SkillsClient />
       <V2Footer />
     </>
   );

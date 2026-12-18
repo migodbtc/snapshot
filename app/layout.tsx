@@ -1,6 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { SITE_URL, getSiteConfig } from "@/lib/content";
 import "./globals.css";
+
+const siteConfig = getSiteConfig();
 
 const jakartaSans = Plus_Jakarta_Sans({
   variable: "--font-v2-sans",
@@ -15,28 +18,59 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://migueljustin.vercel.app"),
-  title: "Miguel Justin Bunda — Software Engineer",
-  description:
-    "Official portfolio of Miguel Justin Bunda showcasing full-stack engineering, cloud architecture, and technical projects.",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: `${siteConfig.profile.name} — ${siteConfig.profile.role}`,
+    template: `%s | ${siteConfig.profile.name}`,
+  },
+  description: siteConfig.profile.tagline,
+  authors: [{ name: siteConfig.profile.name, url: SITE_URL }],
+  creator: siteConfig.profile.name,
+  keywords: [
+    "Miguel Justin Bunda",
+    "Software Engineer",
+    "Full-Stack Developer",
+    "Next.js",
+    "TypeScript",
+    "AWS",
+    "Cloud Architecture",
+    "Portfolio",
+  ],
+  robots: {
+    index: true,
+    follow: true,
+  },
+  icons: {
+    icon: [
+      { url: "/images/favicons/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/images/favicons/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: "/images/favicons/apple-touch-icon.png",
+  },
+  manifest: "/images/favicons/site.webmanifest",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Miguel Justin Bunda — Software Engineer",
-    description:
-      "Official portfolio of Miguel Justin Bunda showcasing full-stack engineering, cloud architecture, and technical projects.",
-    url: "https://migueljustin.vercel.app",
-    siteName: "Miguel Justin | Portfolio",
+    title: `${siteConfig.profile.name} — ${siteConfig.profile.role}`,
+    description: siteConfig.profile.tagline,
+    url: SITE_URL,
+    siteName: `${siteConfig.profile.name} | Portfolio`,
     images: [
       {
-        url: "/images/hero_picture.jpg",
+        url: siteConfig.profile.avatar,
         width: 1200,
         height: 630,
-        alt: "Miguel Justin portfolio preview",
+        alt: `${siteConfig.profile.name} portfolio preview`,
       },
     ],
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${siteConfig.profile.name} — ${siteConfig.profile.role}`,
+    description: siteConfig.profile.tagline,
+    images: [siteConfig.profile.avatar],
   },
 };
 

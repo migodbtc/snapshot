@@ -23,6 +23,7 @@ import {
   EducationArraySchema,
   SiteConfigSchema,
   AboutContentSchema,
+  CertificationsArraySchema,
   ProjectSchema,
   BlogPostSchema,
   TestimonyItemSchema,
@@ -46,6 +47,7 @@ const CONTENT_FILES = {
   testimonies: path.join(CONTENT_DIR, "testimonies.json"),
   experience: path.join(CONTENT_DIR, "experience.json"),
   education: path.join(CONTENT_DIR, "education.json"),
+  certifications: path.join(CONTENT_DIR, "certifications.json"),
   siteConfig: path.join(CONTENT_DIR, "site-config.json"),
   about: path.join(CONTENT_DIR, "about.json"),
 } as const;
@@ -372,6 +374,7 @@ function handleValidate(): void {
     ["testimonies.json", CONTENT_FILES.testimonies, TestimoniesArraySchema],
     ["experience.json", CONTENT_FILES.experience, ExperienceArraySchema],
     ["education.json", CONTENT_FILES.education, EducationArraySchema],
+    ["certifications.json", CONTENT_FILES.certifications, CertificationsArraySchema],
   ] as const) {
     try {
       const parsed = schema.parse(readJsonFile(file));

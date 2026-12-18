@@ -33,6 +33,7 @@ export const BlogPostSchema = z.object({
   topic: z.string(),
   read_time: z.string(),
   excerpt: z.string(),
+  coverImage: z.string().optional(),
   isIntro: z.boolean().default(false),
 });
 
@@ -79,8 +80,9 @@ export const SiteConfigSchema = z.object({
   socialLinks: z.object({
     github: z.string(),
     linkedin: z.string(),
-    facebook: z.string(),
-    communeye: z.string(),
+    resumeUrl: z.string().optional(),
+    facebook: z.string().optional(),
+    communeye: z.string().optional(),
   }),
   aboutDividerPhrases: z.array(z.string()),
   aboutFyiCards: z.array(
@@ -163,6 +165,23 @@ export function calculateReadTime(text: string, wordsPerMinute = 200): string {
   return `${minutes} min read`;
 }
 
+export const CertificationItemSchema = z.object({
+  id: z.string(),
+  title: z.string(),
+  issuer: z.string(),
+  date: z.string(),
+  credentialId: z.string().optional(),
+  description: z.string(),
+  summary: z.string().optional(),
+  tags: z.array(z.string()),
+  badge: z.string().optional(),
+  invertBadge: z.boolean().optional(),
+  image: z.string().optional(),
+  showInResume: z.boolean().default(false),
+});
+
+export const CertificationsArraySchema = z.array(CertificationItemSchema);
+
 export type Project = z.infer<typeof ProjectSchema>;
 export type ProjectPicture = z.infer<typeof ProjectPictureSchema>;
 export type BlogPost = z.infer<typeof BlogPostSchema>;
@@ -174,3 +193,4 @@ export type ExperienceItem = z.infer<typeof ExperienceItemSchema>;
 export type EducationItem = z.infer<typeof EducationItemSchema>;
 export type AboutContent = z.infer<typeof AboutContentSchema>;
 export type TestimonyItem = z.infer<typeof TestimonyItemSchema>;
+export type CertificationItem = z.infer<typeof CertificationItemSchema>;
